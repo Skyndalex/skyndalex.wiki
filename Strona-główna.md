@@ -1,0 +1,1 @@
+Przenoś się pomiędzy stronami za pomocą kategorii po prawej stronie
