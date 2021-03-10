@@ -1,4 +1,3 @@
-# discord.createMessage
 ### Zwykła wiadomość
 
 ```
