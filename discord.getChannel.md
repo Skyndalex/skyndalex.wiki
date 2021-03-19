@@ -17,7 +17,7 @@ console.log(h.name)
 6. `bitrate` - Bitrate
 ### Wysyłanie wiadomości na inny kanał (ID)
 ```
-     discord.createMessage({channel_id: variable}, {
+     discord.createMessage({channel_id: variable.id}, {
                 embed: {
                     title: "Title",
                     description: "description",
